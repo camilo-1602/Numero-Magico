@@ -1,0 +1,65 @@
+/* Quitamos márgenes por defecto */
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Fondo con degradado */
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+
+    /* Centrar el juego en la pantalla */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Tarjeta del juego */
+.contenedor{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:350px;
+    text-align:center;
+
+    /* sombra para efecto moderno */
+    box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+}
+
+/* título */
+h1{
+    color:#333;
+}
+
+/* campo de número */
+input{
+    width:80%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+/* botones */
+button{
+    margin-top:10px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+
+    background:#2575fc;
+    color:white;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+/* efecto cuando pasas el mouse */
+button:hover{
+    background:#1a5edb;
+}
+
+/* mensaje del juego */
+#mensaje{
+    margin-top:15px;
+    font-weight:bold;
+}

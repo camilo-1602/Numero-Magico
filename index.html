@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego del Número Mágico</title>
+
+    <!-- Conectamos el CSS -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <!-- Contenedor principal del juego -->
+    <div class="contenedor">
+
+        <h1>🔮 Juego del Número Mágico</h1>
+
+        <!-- Instrucciones para el jugador -->
+        <p>Adivina el número entre <b>1 y 100</b>. Tienes <b>10 intentos</b>.</p>
+
+        <!-- Campo donde el usuario escribe su número -->
+        <input type="number" id="numeroUsuario" placeholder="Escribe un número">
+
+        <!-- Botón para enviar el intento -->
+        <button id="botonIntentar">Intentar</button>
+
+        <!-- Aquí aparecerán los mensajes del juego -->
+        <p id="mensaje"></p>
+
+        <!-- Mostrar intentos realizados -->
+        <p>Intentos: <span id="contador">1</span> / 10</p>
+
+        <!-- Lista de números que el jugador ha probado -->
+        <p>Números usados:</p>
+        <p id="numerosIntentados"></p>
+
+        <!-- Botón para reiniciar el juego (al inicio está oculto) -->
+        <button id="reiniciar" style="display:none;">Jugar de nuevo</button>
+
+    </div>
+
+    <!-- Librería para alertas -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Librería de confeti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Conectamos el JavaScript -->
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
